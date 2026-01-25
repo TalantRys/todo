@@ -8,7 +8,24 @@
   </head>
 
   <body>
-    <div id="app"></div>
+    <div id="app">
+      <div class="todo">
+        <form action="#" class="todo-form">
+          <input
+            type="text"
+            name="text"
+            class="todo-form__input"
+            placeholder="Введите задачу"
+          />
+          <input type="submit" name="submit" class="todo-form__submit" value="Сохранить" />
+        </form>
+        <ul class="todo-list">
+          <li class="todo-list__item">Lorem, ipsum.</li>
+          <li class="todo-list__item">Lorem, ipsum dolor.</li>
+          <li class="todo-list__item">Lorem.</li>
+        </ul>
+      </div>
+    </div>
     <script type="module" src="/src/js/main.js"></script>
   </body>
 </html>
